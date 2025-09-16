@@ -1,0 +1,109 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "product_name": "Laptop Dell",
+      "image": "https://example.com/laptop.jpg",
+      "price": 15000000,
+      "quantity": 10,
+      "created_at": "2025-09-16"
+    },
+    {
+      "id": 2,
+      "product_name": "iPhone 15",
+      "image": "https://example.com/iphone15.jpg",
+      "price": 25000000,
+      "quantity": 5,
+      "created_at": "2025-09-10"
+    },
+    {
+      "id": 3,
+      "product_name": "Samsung TV",
+      "image": "https://example.com/tv.jpg",
+      "price": 12000000,
+      "quantity": 7,
+      "created_at": "2025-09-12"
+    },
+    {
+      "id": 4,
+      "product_name": "Chuột Logitech",
+      "image": "https://example.com/mouse.jpg",
+      "price": 500000,
+      "quantity": 20,
+      "created_at": "2025-09-15"
+    },
+    {
+      "id": 5,
+      "product_name": "Bàn phím cơ",
+      "image": "https://example.com/keyboard.jpg",
+      "price": 1000000,
+      "quantity": 15,
+      "created_at": "2025-09-14"
+    }
+  ],
+  "students": [
+    {
+      "id": 1,
+      "student_name": "Nguyen Van minh",
+      "email": "a@example.com",
+      "address": "Hà Nội",
+      "phone": "0987654321",
+      "status": true,
+      "created_at": "2025-09-01"
+    },
+    {
+      "id": 2,
+      "student_name": "Tran Thi khanh huyen",
+      "email": "b@example.com",
+      "address": "TP.HCM",
+      "phone": "0912345678",
+      "status": false,
+      "created_at": "2025-09-05"
+    },
+    {
+      "id": 3,
+      "student_name": "Le Van dat",
+      "email": "c@example.com",
+      "address": "Đà Nẵng",
+      "phone": "0977888999",
+      "status": true,
+      "created_at": "2025-09-10"
+    },
+    {
+      "id": 4,
+      "student_name": "Pham Thi hoai linh",
+      "email": "d@example.com",
+      "address": "Hải Phòng",
+      "phone": "0966333444",
+      "status": true,
+      "created_at": "2025-09-12"
+    },
+    {
+      "id": 5,
+      "student_name": "nguyen tai minh ngoc",
+      "email": "e@example.com",
+      "address": "Cần Thơ",
+      "phone": "0933222111",
+      "status": false,
+      "created_at": "2025-09-15"
+    },
+    {
+      "student_name": "Nguyen Van Moi",
+      "email": "moi@example.com",
+      "address": "Hà Nội",
+      "phone": "0911222333",
+      "status": true,
+      "created_at": "2025-09-16",
+      "id": 6
+    },
+    {
+      "student_name": "Nguyen Van Moi",
+      "email": "moi@example.com",
+      "address": "Hà Nội",
+      "phone": "0911222333",
+      "status": true,
+      "created_at": "2025-09-16",
+      "id": 7
+    }
+  ]
+}
